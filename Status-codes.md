@@ -6,4 +6,4 @@
 
 ## Error
 * 1 - Location not found
-* 2 - Date is in the past
+* 2 - Time/Date is in the past
