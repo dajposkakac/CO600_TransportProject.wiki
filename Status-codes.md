@@ -6,3 +6,4 @@
 
 ## Error
 * 1 - Location not found
+* 2 - Date is in the past
