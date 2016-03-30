@@ -6,6 +6,7 @@
 
 ## Error
 * -10 - Invalid request format
+* -3 - Unknown Error
 * -2 - No Internet connection
 * -1 - No server connection
 * 1 - Location not found
